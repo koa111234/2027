@@ -269,6 +269,8 @@ body.nyfx #game-screen{box-shadow:inset 0 0 calc(40px + var(--nyl,1)*14px) rgba(
 #ny-sharetext{width:100%;background:#040f1c;color:#c8eeff;border:1px solid rgba(255,210,74,.45);border-radius:8px;padding:8px;font-size:.8rem;}
 #ny-x{color:#ffd24a;}
 #game-screen{padding-top:calc(12px + env(safe-area-inset-top,0px));padding-bottom:calc(12px + env(safe-area-inset-bottom,0px));}
+
+  .code-credit{position:absolute;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font-family:'Share Tech Mono',monospace;font-size:.68rem;letter-spacing:.08em;color:rgba(200,238,255,.58);pointer-events:none;z-index:2;}
 </style>
 </head>
 <body>
@@ -279,8 +281,8 @@ body.nyfx #game-screen{box-shadow:inset 0 0 calc(40px + var(--nyl,1)*14px) rgba(
 <div class="particles" id="particles"></div>
 <canvas id="focus-canvas"></canvas>
 
-<div class="screen" id="ny-wait"><div class="ny-wrap">
-<div class="ny-sub">COMING SOON</div><div class="ny-big">2027</div>
+<div class="screen" id="ny-wait"><div class="code-credit">Code by Claude / Anthropic</div><div class="ny-wrap">
+<div class="ny-sub">COMING SOON</div><div class="ny-big">2027</div><div class="ny-sub" style="font-family:'Noto Sans JP',sans-serif;font-size:1.15rem;font-weight:700;letter-spacing:.2em;color:#ffd24a;">大微積対決</div>
 <div>2027年1月1日 0:00:01（日本時間）に公開します</div>
 <div class="ny-clock" id="ny-count">--:--:--</div>
 <div class="ny-sub">このまま開いてお待ちください</div>
@@ -288,7 +290,7 @@ body.nyfx #game-screen{box-shadow:inset 0 0 calc(40px + var(--nyl,1)*14px) rgba(
 <input id="wait-url" readonly aria-label="このページのリンク" style="width:100%;background:#040f1c;color:#c8eeff;border:1px solid rgba(255,210,74,.45);border-radius:8px;padding:8px;font-size:.75rem;text-align:center">
 <a id="wait-x" target="_blank" rel="noopener" style="color:#ffd24a">Xに投稿 ▸</a>
 </div></div>
-<div class="screen hidden" id="ny-title"><canvas id="ny-fw"></canvas>
+<div class="screen hidden" id="ny-title"><div class="code-credit">Code by Claude / Anthropic</div><canvas id="ny-fw"></canvas>
   <div class="ny-wrap">
     <div class="ny-sub">HAPPY NEW YEAR</div>
     <div class="ny-big">2027</div>
